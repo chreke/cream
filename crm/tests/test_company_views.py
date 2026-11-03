@@ -393,6 +393,7 @@ def test_create_company_via_form(auth_client, user):
     )
     assert response.status_code == 302
     company = Company.objects.get(name="Itancan Consulting")
+    assert response.url == reverse("company-detail", args=[company.pk])
     assert company.assignee == user
 
 

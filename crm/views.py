@@ -263,7 +263,9 @@ class CompanyCreateView(FlashFormErrorsMixin, CreateView):
 
     model = Company
     form_class = CompanyForm
-    success_url = reverse_lazy("company-list")
+
+    def get_success_url(self):
+        return reverse("company-detail", args=[self.object.pk])
 
     def get_failure_url(self):
         return reverse("company-list")
