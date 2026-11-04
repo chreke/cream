@@ -73,7 +73,7 @@
                 <li>{{ contact.phone }}</li>
               {% endif %}
               {% if contact.linkedin_url %}
-                <li><a href="{{ contact.linkedin_url }}">LinkedIn</a></li>
+                <li><a href="{{ contact.linkedin_url }}">{% include "icons/linkedin.svg" %} LinkedIn</a></li>
               {% endif %}
             </ul>
             {% if contact.note %}
