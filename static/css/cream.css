@@ -7,6 +7,11 @@
  * so theming happens by overriding those variables here.
  */
 
+/* Bootstrap enables smooth scrolling on :root; we want instant scrolling. */
+:root {
+  scroll-behavior: auto !important;
+}
+
 :root,
 [data-bs-theme="light"] {
   --cream-dark: #12141f;
