@@ -31,4 +31,4 @@ EXPOSE 8000
 # Migrations run on every start (idempotent); this is how deploys apply
 # schema changes (specs/014).
 # exec forwards container stop signals to Gunicorn for graceful SDK shutdown.
-CMD ["sh", "-c", "python manage.py migrate --noinput && exec gunicorn cream.wsgi:application --bind 0.0.0.0:8000 --workers 3"]
+CMD ["sh", "-c", "python manage.py migrate --noinput && exec gunicorn cream.wsgi:application --bind 0.0.0.0:8000 --workers 2"]
